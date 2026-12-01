@@ -92,6 +92,7 @@ export const tourGeo: Record<TourSlug, TourGeo> = {
     stops: [
       [57.5297, 22.9333], // Nizwa Fort
       [57.531, 22.9318], // Nizwa Souq
+      [57.5283, 22.9322], // Harat Al Aqr
     ],
     hue: 'deep',
   },
@@ -128,7 +129,7 @@ export const tourMedia: Record<TourSlug, { webm?: string; mp4?: string; poster?:
   'wahiba-desert': { poster: own('desert-camp') },
   'wadi-shab-coast': { poster: photoSrc('wadi-shab') },
   'muscat-night': { poster: photoSrc('muscat-corniche-night') },
-  'nizwa-night': { poster: photoSrc('nizwa-night') },
+  'nizwa-night': { poster: own('nizwa-al-aqr') },
   'al-hamra': { poster: photoSrc('al-hamra') },
   'multi-day': { poster: own('desert-landcruiser') },
 };

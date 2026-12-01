@@ -362,6 +362,10 @@
           {
             "name": "Suq di Nizwa",
             "note": "I vicoli intorno al forte di sera."
+          },
+          {
+            "name": "Quartiere di Al Aqr",
+            "note": "Il quartiere antico accanto al forte, una bella passeggiata sotto le luci di sera."
           }
         ],
         "included": [
@@ -679,7 +683,10 @@
     "lead": "Giornate vere con gli ospiti: il deserto, i wadi e la strada in mezzo.",
     "altGuests": "Issam con ospiti durante un tour in Oman",
     "altIssam": "Issam durante un tour in Oman",
-    "altPlace": "Durante un tour in Oman"
+    "altPlace": "Durante un tour in Oman",
+    "prev": "Foto precedente",
+    "next": "Foto successiva",
+    "open": "Ingrandisci"
   },
   "toursPage": {
     "seoTitle": "Tour privati in Oman in italiano | Oman with Issam",

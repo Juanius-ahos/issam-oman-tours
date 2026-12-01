@@ -74,6 +74,8 @@ const paths = {
   ),
   translate: <path d="M3 5h10M8 3v2m3.5 0c-.8 4-3.4 7.5-7.5 9.5M6 9c1 2 2.8 3.6 5 4.6M13 21l4-10 4 10m-6.8-3.4h5.6" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" />,
   copy: <path d="M9 9h10v10H9V9Zm-4 6V5h10" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" />,
+  chevron: <path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />,
+  expand: <path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />,
 } as const;
 
 export type IconName = keyof typeof paths;

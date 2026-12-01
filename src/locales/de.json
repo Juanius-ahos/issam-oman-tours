@@ -362,6 +362,10 @@
           {
             "name": "Souk von Nizwa",
             "note": "Die Gassen rund um das Fort am Abend."
+          },
+          {
+            "name": "Altstadtviertel Al Aqr",
+            "note": "Das alte Viertel neben dem Fort, ein schöner Spaziergang unter den Lichtern am Abend."
           }
         ],
         "included": [
@@ -679,7 +683,10 @@
     "lead": "Echte Tage mit Gästen: die Wüste, die Wadis und die Straße dazwischen.",
     "altGuests": "Issam mit Gästen auf einer Tour im Oman",
     "altIssam": "Issam auf einer Tour im Oman",
-    "altPlace": "Auf einer Tour im Oman"
+    "altPlace": "Auf einer Tour im Oman",
+    "prev": "Vorheriges Foto",
+    "next": "Nächstes Foto",
+    "open": "Größer ansehen"
   },
   "toursPage": {
     "seoTitle": "Private Touren im Oman auf Deutsch | Oman with Issam",

@@ -362,6 +362,10 @@
           {
             "name": "Soc de Nizwa",
             "note": "Els carrerons al voltant del fort al vespre."
+          },
+          {
+            "name": "Barri d’Al Aqr",
+            "note": "El barri antic al costat del fort, un passeig preciós sota els llums de nit."
           }
         ],
         "included": [
@@ -679,7 +683,10 @@
     "lead": "Dies reals amb viatgers: el desert, els wadis i la carretera entremig.",
     "altGuests": "Issam amb viatgers en un tour per Oman",
     "altIssam": "Issam en un tour per Oman",
-    "altPlace": "En un tour per Oman"
+    "altPlace": "En un tour per Oman",
+    "prev": "Foto anterior",
+    "next": "Foto següent",
+    "open": "Veure més gran"
   },
   "toursPage": {
     "seoTitle": "Tours privats per Oman en català | Oman with Issam",

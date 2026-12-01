@@ -362,6 +362,10 @@
           {
             "name": "Nizwa Souq",
             "note": "The lanes around the fort in the evening."
+          },
+          {
+            "name": "Harat Al Aqr",
+            "note": "The old quarter beside the fort, a lovely walk under the lights at night."
           }
         ],
         "included": [
@@ -679,7 +683,10 @@
     "lead": "Real days with guests: the desert, the wadis and the road between.",
     "altGuests": "Issam with guests on a tour in Oman",
     "altIssam": "Issam on a tour in Oman",
-    "altPlace": "On a tour in Oman"
+    "altPlace": "On a tour in Oman",
+    "prev": "Previous photo",
+    "next": "Next photo",
+    "open": "View larger"
   },
   "toursPage": {
     "seoTitle": "Private Tours in Oman, in Your Language | Oman with Issam",

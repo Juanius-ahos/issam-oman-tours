@@ -362,6 +362,10 @@
           {
             "name": "Souk de Nizwa",
             "note": "Les ruelles autour du fort en soirée."
+          },
+          {
+            "name": "Quartier d’Al Aqr",
+            "note": "Le vieux quartier près du fort, une jolie promenade sous les lumières le soir."
           }
         ],
         "included": [
@@ -679,7 +683,10 @@
     "lead": "De vraies journées avec des voyageurs : le désert, les wadis et la route entre les deux.",
     "altGuests": "Issam avec des voyageurs lors d’un circuit à Oman",
     "altIssam": "Issam lors d’un circuit à Oman",
-    "altPlace": "Lors d’un circuit à Oman"
+    "altPlace": "Lors d’un circuit à Oman",
+    "prev": "Photo précédente",
+    "next": "Photo suivante",
+    "open": "Agrandir"
   },
   "toursPage": {
     "seoTitle": "Circuits privés à Oman en français | Oman with Issam",

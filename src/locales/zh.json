@@ -362,6 +362,10 @@
           {
             "name": "尼兹瓦集市",
             "note": "傍晚城堡周围的小巷。"
+          },
+          {
+            "name": "阿克尔老村",
+            "note": "城堡旁的老街区，夜晚在灯光下散步十分惬意。"
           }
         ],
         "included": [
@@ -679,7 +683,10 @@
     "lead": "与客人度过的真实日子：沙漠、干河谷和沿途的路。",
     "altGuests": "Issam 与客人在阿曼的行程中",
     "altIssam": "Issam 在阿曼的行程中",
-    "altPlace": "在阿曼的行程中"
+    "altPlace": "在阿曼的行程中",
+    "prev": "上一张",
+    "next": "下一张",
+    "open": "查看大图"
   },
   "toursPage": {
     "seoTitle": "阿曼私人包团游，中文讲解 | Oman with Issam",

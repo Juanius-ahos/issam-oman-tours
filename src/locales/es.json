@@ -362,6 +362,10 @@
           {
             "name": "Zoco de Nizwa",
             "note": "Las callejuelas alrededor del fuerte por la tarde."
+          },
+          {
+            "name": "Barrio de Al Aqr",
+            "note": "El barrio antiguo junto al fuerte, un paseo precioso bajo las luces de noche."
           }
         ],
         "included": [
@@ -679,7 +683,10 @@
     "lead": "Días reales con viajeros: el desierto, los wadis y la carretera entre ellos.",
     "altGuests": "Issam con viajeros en un tour por Omán",
     "altIssam": "Issam en un tour por Omán",
-    "altPlace": "En un tour por Omán"
+    "altPlace": "En un tour por Omán",
+    "prev": "Foto anterior",
+    "next": "Foto siguiente",
+    "open": "Ver más grande"
   },
   "toursPage": {
     "seoTitle": "Tours privados por Omán en español | Oman with Issam",

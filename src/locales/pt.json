@@ -362,6 +362,10 @@
           {
             "name": "Souq de Nizwa",
             "note": "As ruelas à volta do forte ao fim do dia."
+          },
+          {
+            "name": "Bairro de Al Aqr",
+            "note": "O bairro antigo junto ao forte, um passeio encantador sob as luzes à noite."
           }
         ],
         "included": [
@@ -679,7 +683,10 @@
     "lead": "Dias reais com viajantes: o deserto, os wadis e a estrada pelo meio.",
     "altGuests": "Issam com viajantes num tour em Omã",
     "altIssam": "Issam num tour em Omã",
-    "altPlace": "Num tour em Omã"
+    "altPlace": "Num tour em Omã",
+    "prev": "Foto anterior",
+    "next": "Próxima foto",
+    "open": "Ver maior"
   },
   "toursPage": {
     "seoTitle": "Tours privados em Omã em português | Oman with Issam",
