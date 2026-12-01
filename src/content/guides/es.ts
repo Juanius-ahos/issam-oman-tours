@@ -55,7 +55,7 @@ const es: GuideSet = {
         ],
       },
     ],
-    tours: ['muscat-city', 'wahiba-desert', 'wadi-shab-coast', 'nizwa-mountains'],
+    tours: ['muscat-city', 'wahiba-desert', 'wadi-shab-coast', 'nizwa-mountains', 'salalah'],
     faq: [
       { q: '¿Cuál es el mejor mes para viajar a Omán?', a: 'De diciembre a febrero son los meses más suaves, y de octubre a abril es la mejor temporada en general para Mascate, el desierto y los wadis.' },
       { q: '¿Hace demasiado calor en Omán en verano?', a: 'De junio a agosto hace mucho calor en Mascate y el interior, a menudo más de 40 °C. Los tours siguen siendo posibles a primera hora y por la tarde, y Salalah, en el sur, está verde y más fresca con el monzón.' },

@@ -54,7 +54,7 @@ const en: GuideSet = {
         ],
       },
     ],
-    tours: ['muscat-city', 'wahiba-desert', 'wadi-shab-coast', 'nizwa-mountains'],
+    tours: ['muscat-city', 'wahiba-desert', 'wadi-shab-coast', 'nizwa-mountains', 'salalah'],
     faq: [
       { q: 'What is the best month to visit Oman?', a: 'December to February are the mildest months, and October to April is the best season overall for Muscat, the desert and the wadis.' },
       { q: 'Is Oman too hot in summer?', a: 'June to August are very hot in Muscat and the interior, often above 40 °C. Tours are still possible early in the morning and in the evening, and Salalah in the south is green and cooler in the monsoon season.' },

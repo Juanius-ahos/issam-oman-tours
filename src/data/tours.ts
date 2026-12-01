@@ -20,9 +20,12 @@ export type TourGeo = {
   start: LngLat;
   /** Color role for this route on the map. */
   hue: 'accent' | 'amber' | 'ink' | 'deep';
+  /** Which satellite map the tour is drawn on (default: the north). */
+  region?: MapRegion;
 };
 
 const MUSCAT: LngLat = [58.4059, 23.588];
+const SALALAH: LngLat = [54.0923, 17.0151];
 
 export const tourGeo: Record<TourSlug, TourGeo> = {
   'muscat-city': {
@@ -120,6 +123,18 @@ export const tourGeo: Record<TourSlug, TourGeo> = {
     ],
     hue: 'ink',
   },
+  salalah: {
+    slug: 'salalah',
+    index: '09',
+    start: SALALAH,
+    stops: [
+      [54.4527, 17.1048], // Wadi Darbat
+      [53.7783, 16.8815], // Mughsail Beach
+      [54.1082, 17.0036], // Al Haffa
+    ],
+    hue: 'accent',
+    region: 'dhofar',
+  },
 };
 
 /** Per tour: a real photo now. Add webm and mp4 from Issam's footage and the video takes over. */
@@ -132,7 +147,20 @@ export const tourMedia: Record<TourSlug, { webm?: string; mp4?: string; poster?:
   'nizwa-night': { poster: own('nizwa-al-aqr') },
   'al-hamra': { poster: photoSrc('al-hamra') },
   'multi-day': { poster: own('desert-landcruiser') },
+  salalah: { poster: photoSrc('salalah-darbat') },
 };
 
 /** Map extent (northern Oman) used by both the SVG fallback and the 3D terrain. */
 export const mapBounds = { west: 56.6, east: 59.9, south: 21.9, north: 24.2 };
+
+/** The satellite maps. Each image was exported for exactly its bounds, at the
+   same pixel aspect, so one projection and one frame size fit both. Dhofar
+   (Salalah) is about 1,000 km south of the north map, so it has its own. */
+export type MapRegion = 'north' | 'dhofar';
+export const mapRegions: Record<MapRegion, { bounds: typeof mapBounds; image: string; city: { name: string; at: LngLat }; homeMinZoom: number }> = {
+  north: { bounds: mapBounds, image: 'oman-satellite', city: { name: 'Muscat', at: MUSCAT }, homeMinZoom: 1.5 },
+  // Framed so the Salalah stops sit in the open area above the home cards at 1x;
+  // the open sea far from the coast is evened out (the 2016 mosaic has a hard edge there).
+  dhofar: { bounds: { west: 53.23, east: 54.57, south: 16.3111, north: 17.245 }, image: 'dhofar-satellite', city: { name: 'Salalah', at: SALALAH }, homeMinZoom: 1 },
+};
+export const regionOf = (slug: TourSlug): MapRegion => tourGeo[slug].region ?? 'north';

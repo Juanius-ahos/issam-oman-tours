@@ -55,7 +55,7 @@ const it: GuideSet = {
         ],
       },
     ],
-    tours: ['muscat-city', 'wahiba-desert', 'wadi-shab-coast', 'nizwa-mountains'],
+    tours: ['muscat-city', 'wahiba-desert', 'wadi-shab-coast', 'nizwa-mountains', 'salalah'],
     faq: [
       { q: 'Qual è il mese migliore per andare in Oman?', a: 'Da dicembre a febbraio sono i mesi più miti, e da ottobre ad aprile è la stagione migliore in generale per Mascate, il deserto e i wadi.' },
       { q: 'In estate in Oman fa troppo caldo?', a: 'Da giugno ad agosto fa molto caldo a Mascate e nell’interno, spesso oltre i 40 °C. I tour sono comunque possibili al mattino presto e la sera, e Salalah, al sud, è verde e più fresca durante il monsone.' },

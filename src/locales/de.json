@@ -112,7 +112,7 @@
   },
   "tours": {
     "eyebrow": "Die Touren",
-    "title": "Acht Wege, Oman zu erleben",
+    "title": "Neun Wege, Oman zu erleben",
     "lead": "Jede Tour ist privat und anpassbar. Wählen Sie einen Tag oder einen Abend, oder verbinden Sie mehrere zu einer Rundreise über einige Tage.",
     "view": "Zur Tour",
     "videoLabel": "Video",
@@ -345,10 +345,10 @@
       },
       "nizwa-night": {
         "name": "Nizwa bei Nacht",
-        "short": "Die alte Hauptstadt bei Nacht, mit dem beleuchteten Fort von Nizwa über dem Souk.",
+        "short": "Die alte Hauptstadt bei Nacht: das beleuchtete Fort von Nizwa und ein Spaziergang unter den Lichtern von Harat Al Aqr.",
         "seoTitle": "Private Tour Nizwa bei Nacht auf Deutsch",
-        "seoDescription": "Private Tour Nizwa bei Nacht ab Maskat mit Issam auf Deutsch: das beleuchtete Fort von Nizwa und der Souk am Abend. Abholung an Ihrer Unterkunft.",
-        "intro": "Nizwa am Abend, wenn der runde Turm des Forts vor dem Nachthimmel leuchtet und die Gassen des Souks ringsum lange geöffnet bleiben.",
+        "seoDescription": "Private Tour Nizwa bei Nacht ab Maskat mit Issam auf Deutsch: das beleuchtete Fort, der Souk am Abend und ein Spaziergang durch Harat Al Aqr.",
+        "intro": "Nizwa am Abend, wenn der runde Turm des Forts vor dem Nachthimmel leuchtet. Gleich daneben hängen Lichterketten über dem alten Viertel Harat Al Aqr, und ein Spaziergang durch seine Gassen gehört zu den schönsten Momenten des Abends.",
         "duration": "Ein Abend, bei der Buchung abgestimmt",
         "distance": "Etwa 320 km hin und zurück ab Maskat",
         "bestTime": "Das ganze Jahr",
@@ -462,6 +462,42 @@
           "Maskat bei Nacht",
           "Kamelritt, Quad oder Dune Bashing"
         ]
+      },
+      "salalah": {
+        "name": "Salalah und Wadi Darbat",
+        "short": "Der grüne Süden Omans: die Wasserfälle und Seen des Wadi Darbat, weiße Strände unter den Klippen, Kamele und Kühe auf den Hügeln.",
+        "seoTitle": "Private Salalah-Tour: Wadi Darbat und Strände",
+        "seoDescription": "Private Salalah-Tour mit Issam auf Deutsch: die Wasserfälle und Seen des Wadi Darbat, der Strand von Mughsail und Al Haffa im grünen Süden Omans.",
+        "intro": "Erleben Sie Salalah mit Issam. In Dhofar, dem äußersten Süden Omans, verändert sich das Land: Strände unter Klippen, grüne Hügel, fließendes Wasser, und Kamele und Kühe, die an den Hängen grasen. Der Tag führt hinauf ins Wadi Darbat mit seinen Seen und Wasserfällen und dann die Küste entlang zu den Stränden.",
+        "duration": "Bei der Buchung abgestimmt",
+        "distance": "In Dhofar, etwa 1.000 km südlich von Maskat",
+        "bestTime": "Am grünsten im Khareef, etwa Juni bis September",
+        "difficulty": "Leicht, kurze Wege zu Fuß",
+        "group": "Privat, 1 bis 45 Reisende",
+        "stops": [
+          {
+            "name": "Wadi Darbat",
+            "note": "Wasserfälle und Seen in einem grünen Tal, mit Kamelen und Kühen ringsum."
+          },
+          {
+            "name": "Strand von Mughsail",
+            "note": "Ein langer weißer Strand unter den Klippen, mit Blaslöchern im Fels am westlichen Ende."
+          },
+          {
+            "name": "Al Haffa",
+            "note": "Die Uferpromenade von Salalah, mit dem alten Weihrauch-Souk in der Nähe."
+          }
+        ],
+        "included": [
+          "Privater Guide in Ihrer Sprache",
+          "Route, Abholung und Zeiten bei der Buchung abgestimmt"
+        ],
+        "notIncluded": [
+          "Die Anreise nach Salalah, sofern nicht in Ihrem Programm vereinbart",
+          "Alles, was nicht in Ihrem Programm vereinbart ist"
+        ],
+        "bring": [],
+        "extras": []
       }
     }
   },

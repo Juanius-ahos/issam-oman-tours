@@ -55,7 +55,7 @@ const de: GuideSet = {
         ],
       },
     ],
-    tours: ['muscat-city', 'wahiba-desert', 'wadi-shab-coast', 'nizwa-mountains'],
+    tours: ['muscat-city', 'wahiba-desert', 'wadi-shab-coast', 'nizwa-mountains', 'salalah'],
     faq: [
       { q: 'Welcher Monat ist der beste für eine Reise in den Oman?', a: 'Dezember bis Februar sind die mildesten Monate. Insgesamt ist Oktober bis April die beste Zeit für Maskat, die Wüste und die Wadis.' },
       { q: 'Ist es im Oman im Sommer zu heiß?', a: 'Juni bis August ist es in Maskat und im Landesinneren sehr heiß, oft über 40 °C. Touren sind früh morgens und abends trotzdem möglich, und Salalah im Süden ist in der Monsunzeit grün und kühler.' },

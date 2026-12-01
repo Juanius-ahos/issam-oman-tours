@@ -1,6 +1,6 @@
 /* "Moments from Issam's tours": his own photos from real tours, sent by him.
-   No captions or places are claimed. Guests' children with visible faces are
-   left out on purpose.
+   No captions or places are claimed. Guests' children are shown only where
+   approved (the boat and the drummers, approved by the AHOS owner 2026-12-01).
 
    Layout: justified rows. Every photo keeps its own shape (no cropping), and the
    rows are balanced so each one fills the full width exactly. The server render
@@ -26,9 +26,11 @@ const shots: { name: string; kind: Kind; w: number; h: number }[] = [
   { name: 'guests-karak', kind: 'guests', w: 1000, h: 968 },
   { name: 'guests-fort-selfie', kind: 'place', w: 1000, h: 750 },
   { name: 'issam-fort', kind: 'issam', w: 773, h: 1280 },
+  { name: 'fort-drummers', kind: 'guests', w: 960, h: 1280 },
   { name: 'desert-sunset', kind: 'guests', w: 960, h: 1280 },
   { name: 'guests-doorway', kind: 'place', w: 852, h: 1280 },
   { name: 'wadi-pool', kind: 'place', w: 960, h: 1280 },
+  { name: 'guests-boat', kind: 'guests', w: 960, h: 1280 },
   { name: 'issam-jacket', kind: 'issam', w: 1280, h: 1299 },
   { name: 'guests-lunch', kind: 'guests', w: 960, h: 1280 },
   { name: 'guests-dunes', kind: 'guests', w: 960, h: 1280 },

@@ -112,7 +112,7 @@
   },
   "tours": {
     "eyebrow": "Les circuits",
-    "title": "Huit façons de découvrir Oman",
+    "title": "Neuf façons de découvrir Oman",
     "lead": "Chaque circuit est privé et personnalisable. Choisissez une journée ou une soirée, ou réunissez-en plusieurs en un circuit de quelques jours.",
     "view": "Voir le circuit",
     "videoLabel": "Vidéo",
@@ -345,10 +345,10 @@
       },
       "nizwa-night": {
         "name": "Nizwa la nuit",
-        "short": "L’ancienne capitale la nuit, avec le fort de Nizwa illuminé au-dessus du souk.",
+        "short": "L’ancienne capitale la nuit : le fort de Nizwa illuminé et une promenade sous les lumières de Harat Al Aqr.",
         "seoTitle": "Visite privée de Nizwa la nuit en français",
-        "seoDescription": "Visite privée de Nizwa la nuit depuis Mascate avec Issam en français : le fort de Nizwa illuminé et le souk en soirée. Prise en charge à votre hébergement.",
-        "intro": "Nizwa le soir, quand la tour ronde du fort brille dans le ciel nocturne et que les ruelles du souk restent ouvertes tard.",
+        "seoDescription": "Visite privée de Nizwa la nuit depuis Mascate avec Issam en français : le fort illuminé, le souk en soirée et une promenade dans Harat Al Aqr.",
+        "intro": "Nizwa le soir, quand la tour ronde du fort brille dans le ciel nocturne. Juste à côté, le vieux quartier de Harat Al Aqr s’illumine de guirlandes, et une promenade dans ses ruelles est l’un des plus beaux moments de la soirée.",
         "duration": "Une soirée, convenue à la réservation",
         "distance": "Environ 320 km aller-retour depuis Mascate",
         "bestTime": "Toute l’année",
@@ -462,6 +462,42 @@
           "Mascate la nuit",
           "Balade à dos de chameau, quad ou dune bashing"
         ]
+      },
+      "salalah": {
+        "name": "Salalah et Wadi Darbat",
+        "short": "Le sud vert d’Oman : les cascades et les lacs de Wadi Darbat, des plages blanches sous les falaises, des chameaux et des vaches sur les collines.",
+        "seoTitle": "Visite privée de Salalah : Wadi Darbat et plages",
+        "seoDescription": "Visite privée de Salalah avec Issam en français : les cascades et lacs de Wadi Darbat, la plage de Mughsail et Al Haffa, dans le sud vert d’Oman.",
+        "intro": "Vivez Salalah avec Issam. Dans le Dhofar, à l’extrême sud d’Oman, le pays change : des plages sous les falaises, des collines vertes, de l’eau qui coule, et des chameaux et des vaches qui paissent sur les pentes. La journée vous emmène à Wadi Darbat, avec ses lacs et ses cascades, puis le long de la côte jusqu’aux plages.",
+        "duration": "Convenue à la réservation",
+        "distance": "Dans le Dhofar, à environ 1 000 km au sud de Mascate",
+        "bestTime": "Plus vert pendant le khareef, de juin à septembre environ",
+        "difficulty": "Facile, courtes marches",
+        "group": "Privé, de 1 à 45 voyageurs",
+        "stops": [
+          {
+            "name": "Wadi Darbat",
+            "note": "Cascades et lacs dans une vallée verte, avec des chameaux et des vaches qui paissent autour."
+          },
+          {
+            "name": "Plage de Mughsail",
+            "note": "Une longue plage blanche sous les falaises, avec des geysers marins à son extrémité ouest."
+          },
+          {
+            "name": "Al Haffa",
+            "note": "Le front de mer de Salalah, avec le vieux souk de l’encens tout près."
+          }
+        ],
+        "included": [
+          "Guide privé dans votre langue",
+          "Itinéraire, prise en charge et horaires convenus à la réservation"
+        ],
+        "notIncluded": [
+          "Le trajet jusqu’à Salalah, sauf accord dans votre programme",
+          "Tout ce qui n’est pas convenu dans votre programme"
+        ],
+        "bring": [],
+        "extras": []
       }
     }
   },

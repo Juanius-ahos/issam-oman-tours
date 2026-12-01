@@ -112,7 +112,7 @@
   },
   "tours": {
     "eyebrow": "Els tours",
-    "title": "Vuit maneres de veure Oman",
+    "title": "Nou maneres de veure Oman",
     "lead": "Cada tour és privat i personalitzable. Tria un dia o un vespre, o uneix-ne uns quants en un viatge circular de pocs dies.",
     "view": "Veure el tour",
     "videoLabel": "Vídeo",
@@ -345,10 +345,10 @@
       },
       "nizwa-night": {
         "name": "Nizwa de nit",
-        "short": "L’antiga capital de nit, amb el fort de Nizwa il·luminat sobre el soc.",
+        "short": "L’antiga capital de nit: el fort de Nizwa il·luminat i un passeig sota els llums de Harat Al Aqr.",
         "seoTitle": "Tour privat de Nizwa de nit en català",
-        "seoDescription": "Tour privat de Nizwa de nit des de Mascat amb Issam en català: el fort de Nizwa il·luminat i el soc al vespre. Recollida allà on t’allotgis.",
-        "intro": "Nizwa al vespre, quan la torre rodona del fort brilla contra el cel nocturn i els carrerons del soc queden oberts fins tard.",
+        "seoDescription": "Tour privat de Nizwa de nit des de Mascat amb Issam en català: el fort il·luminat, el soc al vespre i un passeig per Harat Al Aqr.",
+        "intro": "Nizwa al vespre, quan la torre rodona del fort brilla contra el cel nocturn. Al costat, el barri antic de Harat Al Aqr s’omple de llums, i passejar pels seus carrerons és un dels millors moments de la nit.",
         "duration": "Un vespre, a concretar en reservar",
         "distance": "Uns 320 km anada i tornada des de Mascat",
         "bestTime": "Tot l’any",
@@ -462,6 +462,42 @@
           "Mascat de nit",
           "Passeig en camell, quad o dune bashing"
         ]
+      },
+      "salalah": {
+        "name": "Salalah i Wadi Darbat",
+        "short": "El sud verd d’Oman: les cascades i els llacs de Wadi Darbat, platges blanques sota els penya-segats, camells i vaques als turons.",
+        "seoTitle": "Tour privat per Salalah: Wadi Darbat i platges",
+        "seoDescription": "Tour privat per Salalah amb Issam en català: les cascades i els llacs de Wadi Darbat, la platja de Mughsail i Al Haffa, al sud verd d’Oman.",
+        "intro": "Viu Salalah amb Issam. A Dhofar, l’extrem sud d’Oman, el país canvia: platges sota els penya-segats, turons verds, aigua que corre, i camells i vaques pasturant als vessants. El dia et porta a Wadi Darbat, amb els seus llacs i cascades, i per la costa fins a les platges.",
+        "duration": "A concretar en reservar",
+        "distance": "A Dhofar, a uns 1.000 km al sud de Mascat",
+        "bestTime": "Més verd durant el khareef, aproximadament de juny a setembre",
+        "difficulty": "Fàcil, passejades curtes",
+        "group": "Privat, d’1 a 45 viatgers",
+        "stops": [
+          {
+            "name": "Wadi Darbat",
+            "note": "Cascades i llacs en una vall verda, amb camells i vaques pasturant al voltant."
+          },
+          {
+            "name": "Platja de Mughsail",
+            "note": "Una llarga platja blanca sota els penya-segats, amb bufadors a l’extrem oest."
+          },
+          {
+            "name": "Al Haffa",
+            "note": "El passeig marítim de Salalah, amb l’antic soc de l’encens a prop."
+          }
+        ],
+        "included": [
+          "Guia privat en el teu idioma",
+          "Ruta, recollida i horaris acordats en reservar"
+        ],
+        "notIncluded": [
+          "El viatge fins a Salalah, si no s’acorda en el teu pla",
+          "Tot el que no estigui acordat en el teu pla"
+        ],
+        "bring": [],
+        "extras": []
       }
     }
   },

@@ -1,10 +1,11 @@
-/* The routes on real satellite imagery of northern Oman. Lines follow the
-   actual roads (data/routeLines.ts). The camera flies to whichever tour is
-   active, or frames one tour on its own page. */
+/* The routes on real satellite imagery: northern Oman, and Dhofar for the
+   Salalah tour (its own image, about 1,000 km south). Lines follow the actual
+   roads (data/routeLines.ts). The camera flies to whichever tour is active, or
+   frames one tour on its own page; a Dhofar tour switches the image. */
 import { useEffect, useRef } from 'react';
 import { tourSlugs, type TourSlug } from '../config';
 import { routeLines } from '../data/routeLines';
-import { tourGeo } from '../data/tours';
+import { mapRegions, regionOf, tourGeo, type MapRegion } from '../data/tours';
 import { useI18n } from '../i18n';
 import { gsap } from '../motion/gsap';
 import { prefersReducedMotion } from '../lib/viewport';
@@ -22,10 +23,11 @@ const labelLeft: Record<TourSlug, number[]> = {
   'nizwa-night': [1],
   'al-hamra': [1],
   'multi-day': [1],
+  salalah: [1],
 };
 const linePath = (slug: TourSlug) =>
   routeLines[slug]
-    .map(project)
+    .map((p) => project(p, regionOf(slug)))
     .map(([x, y], i) => `${i ? 'L' : 'M'}${x.toFixed(1)} ${y.toFixed(1)}`)
     .join('');
 
@@ -74,7 +76,9 @@ export function SatelliteRouteMap({ active, focus, className = '' }: { active?: 
   const stage = useRef<HTMLDivElement>(null);
   const cam = useRef<HTMLDivElement>(null);
   const target = focus ?? active ?? null;
-  const slugs = focus ? [focus] : tourSlugs;
+  const region: MapRegion = target ? regionOf(target) : 'north';
+  const slugs = (focus ? [focus] : tourSlugs).filter((s) => regionOf(s) === region);
+  const proj = (p: [number, number]) => project(p, region);
 
   useEffect(() => {
     const box = stage.current!;
@@ -89,14 +93,14 @@ export function SatelliteRouteMap({ active, focus, className = '' }: { active?: 
       let y = 0;
       if (target) {
         // A tour page frames the whole drive from Muscat; the home page zooms to the stops.
-        const pts = (focus ? routeLines[target] : tourGeo[target].stops).map(project).map(([px, py]) => [(px / W) * mw, (py / H) * mh]);
+        const pts = (focus ? routeLines[target] : tourGeo[target].stops).map(proj).map(([px, py]) => [(px / W) * mw, (py / H) * mh]);
         const xs = pts.map((p) => p[0]);
         const ys = pts.map((p) => p[1]);
         const bw = Math.max(...xs) - Math.min(...xs) || 1;
         const bh = Math.max(...ys) - Math.min(...ys) || 1;
         // Home page: keep the route in the open area above the cards and beside the heading.
         const area = focus ? { w: cw * 0.8, h: ch * 0.72, x: cw * 0.5, y: ch * 0.5 } : { w: cw * 0.5, h: ch * 0.4, x: cw * 0.66, y: ch * 0.3 };
-        scale = gsap.utils.clamp(focus ? 1 : 1.5, MAX_ZOOM, Math.min(area.w / bw, area.h / bh));
+        scale = gsap.utils.clamp(focus ? 1 : mapRegions[region].homeMinZoom, MAX_ZOOM, Math.min(area.w / bw, area.h / bh));
         const cx = (Math.min(...xs) + Math.max(...xs)) / 2;
         const cy = (Math.min(...ys) + Math.max(...ys)) / 2;
         const limX = Math.max(0, (mw * scale - cw) / 2);
@@ -115,15 +119,16 @@ export function SatelliteRouteMap({ active, focus, className = '' }: { active?: 
     const onResize = () => place(false);
     window.addEventListener('resize', onResize);
     return () => window.removeEventListener('resize', onResize);
-  }, [target, focus]);
+  }, [target, focus, region]);
 
-  const muscat = project(tourGeo['muscat-city'].start);
+  const map = mapRegions[region];
+  const city = proj(map.city.at);
   return (
     <div ref={stage} className={`sat-map ${className}`} role="img" aria-label={m.tours.mapFallback}>
-      <div ref={cam} className="sat-cam">
+      <div ref={cam} key={region} className="sat-cam">
         <img
-          src={`${BASE}media/map/oman-satellite-1600.webp`}
-          srcSet={`${BASE}media/map/oman-satellite-1600.webp 1600w, ${BASE}media/map/oman-satellite-3200.webp 3200w`}
+          src={`${BASE}media/map/${map.image}-1600.webp`}
+          srcSet={`${BASE}media/map/${map.image}-1600.webp 1600w, ${BASE}media/map/${map.image}-3200.webp 3200w`}
           sizes={focus ? '(max-width: 900px) 100vw, 45vw' : '(max-width: 900px) 100vw, 170vw'}
           width={3200}
           height={2365}
@@ -148,22 +153,22 @@ export function SatelliteRouteMap({ active, focus, className = '' }: { active?: 
           if (!open) {
             if (target) return null;
             return (
-              <span key={slug} data-index={g.index} className="sat-pin sat-pin-end" style={pct(project(g.stops[g.stops.length - 1]))}>
+              <span key={slug} data-index={g.index} className="sat-pin sat-pin-end" style={pct(proj(g.stops[g.stops.length - 1]))}>
                 {g.index}
               </span>
             );
           }
           return g.stops.map((s, i) => (
-            <span key={`${slug}-${i}`} className={`sat-pin ${labelLeft[slug].includes(i) ? 'sat-pin-flip' : ''}`} style={pct(project(s))}>
+            <span key={`${slug}-${i}`} className={`sat-pin ${labelLeft[slug].includes(i) ? 'sat-pin-flip' : ''}`} style={pct(proj(s))}>
               <b>{i + 1}</b>
               <em>{m.tours.items[slug].stops[i].name}</em>
             </span>
           ));
         })}
         {!focus && (
-          <span className="sat-pin sat-pin-city" style={pct(muscat)}>
+          <span className="sat-pin sat-pin-city" style={pct(city)}>
             <i />
-            <em>Muscat</em>
+            <em>{map.city.name}</em>
           </span>
         )}
       </div>

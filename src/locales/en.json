@@ -112,7 +112,7 @@
   },
   "tours": {
     "eyebrow": "The tours",
-    "title": "Eight ways to see Oman",
+    "title": "Nine ways to see Oman",
     "lead": "Every tour is private and customizable. Pick a day or an evening, or join several into a round trip of a few days.",
     "view": "View tour",
     "videoLabel": "Video loop",
@@ -345,10 +345,10 @@
       },
       "nizwa-night": {
         "name": "Nizwa by Night",
-        "short": "The old capital after dark, with Nizwa Fort lit up above the souq.",
+        "short": "The old capital after dark: Nizwa Fort lit up and a walk under the lights of Harat Al Aqr.",
         "seoTitle": "Private Nizwa by Night Tour",
-        "seoDescription": "Private Nizwa by night tour from Muscat with Issam in your language: Nizwa Fort lit up and the souq around it in the evening. Pickup wherever you stay.",
-        "intro": "Nizwa in the evening, when the round tower of the fort glows against the night sky and the lanes of the souq around it stay open late.",
+        "seoDescription": "Private Nizwa by night tour from Muscat with Issam in your language: the fort lit up, the evening souq and a walk through Harat Al Aqr.",
+        "intro": "Nizwa in the evening, when the round tower of the fort glows against the night sky. Beside it, the old quarter of Harat Al Aqr is strung with lights, and a walk through its lanes is one of the loveliest parts of the evening.",
         "duration": "An evening, agreed when you book",
         "distance": "About 320 km round trip from Muscat",
         "bestTime": "All year",
@@ -462,6 +462,42 @@
           "Muscat by night",
           "Camel ride, quad or dune bashing"
         ]
+      },
+      "salalah": {
+        "name": "Salalah and Wadi Darbat",
+        "short": "The green south of Oman: the waterfalls and lakes of Wadi Darbat, white beaches below the cliffs, camels and cows on the hills.",
+        "seoTitle": "Private Salalah Tour: Wadi Darbat and Beaches",
+        "seoDescription": "Private Salalah tour with Issam in your language: the waterfalls and lakes of Wadi Darbat, Mughsail Beach and Al Haffa, in the green south of Oman.",
+        "intro": "Experience Salalah with Issam. In Dhofar, the far south of Oman, the country changes: beaches below the cliffs, green hills, running water, and camels and cows grazing on the slopes. The day takes you up into Wadi Darbat, with its lakes and waterfalls, and along the coast to the beaches.",
+        "duration": "Agreed when you book",
+        "distance": "In Dhofar, about 1,000 km south of Muscat",
+        "bestTime": "Greenest in the khareef, about June to September",
+        "difficulty": "Easy, short walks",
+        "group": "Private, 1 to 45 travelers",
+        "stops": [
+          {
+            "name": "Wadi Darbat",
+            "note": "Waterfalls and lakes in a green valley, with camels and cows grazing around them."
+          },
+          {
+            "name": "Mughsail Beach",
+            "note": "A long white beach below the cliffs, with blowholes at its western end."
+          },
+          {
+            "name": "Al Haffa",
+            "note": "Salalah’s seafront, with the old frankincense souq nearby."
+          }
+        ],
+        "included": [
+          "Private guide in your language",
+          "Route, pickup and timing agreed when you book"
+        ],
+        "notIncluded": [
+          "Travel to Salalah, unless agreed in your plan",
+          "Anything not agreed in your plan"
+        ],
+        "bring": [],
+        "extras": []
       }
     }
   },
